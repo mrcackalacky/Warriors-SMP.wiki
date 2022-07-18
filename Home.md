@@ -1,0 +1,3 @@
+## Welcome to the Warriors SMP wiki!
+
+### Pages will be added eventually...
