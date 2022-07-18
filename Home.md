@@ -1,3 +1,3 @@
 ## Welcome to the Warriors SMP wiki!
 
-### Pages will be added eventually...
+### [Minecraft Capes Guide ](https://github.com/mrcackalacky/Warriors-SMP/wiki/MinecraftCapes-Mod)
