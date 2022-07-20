@@ -9,7 +9,7 @@
 
 
 ## Memory
-3. While that is installing, open your computer's settings, for windows click system at the top left, then scroll down till you see about and click it, you should see a line called Installed RAM, write down this number for later. For Mac users, press the apple icon in the top left, then press "About This Mac", Then look for the line that says Memory, write down this number (it should have a number followed by GB).
+3. While that is installing, open your computer's settings. For windows, click system at the top left, then scroll down until you see "About" and click it, you should see a line called Installed RAM, write down this number for later. For Mac users, press the apple icon in the top left, then press "About This Mac", Then look for the line that says Memory, write down this number (it should have a number followed by GB).
 
 |Windows|Mac|
 |--|--|
@@ -18,7 +18,7 @@
 4. Once curseforge installs open it and press the settings (gear) icon in the bottom left corner.
 5. Select Minecraft under the Game Specific heading on the left.
 6. Scroll down til you see Java Settings and you should see a slider under Allocated Memory.
-7. Take that number you found in step 3, if that number says 8GB, then moved the slider to say 4096. If the number said 16GB or more, then you can move the slider anywhere from 4096 to 8192 (8192 is recommended if you have 16GB or more of ram).
+7. Take that number you found in step 3, if that number says 8GB, then move the slider to say 4096MB. If the number in settings said 16GB or more, then you can move the slider anywhere from 4096MB to 8192MB (8192MB is recommended if you have 16GB or more of ram).
 
 |8GB|16GB|
 |--|--|
