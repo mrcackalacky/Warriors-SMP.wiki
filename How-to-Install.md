@@ -1,4 +1,6 @@
 # Warriors SMP Install Guide
+(right click open in new tab to see the fullscreen images)
+
 
 ## Installing Curseforge
 1. First you'll need to download the curseforge app, this is how you install the modpack! 
