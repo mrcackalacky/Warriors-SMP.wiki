@@ -20,7 +20,7 @@
 
 |8GB|16GB|
 |--|--|
-|https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%205-6%20for%208GB.jpg?raw=true|![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%205-6%20for%2016GB.jpg)|
+|![](https://raw.githubusercontent.com/mrcackalacky/Warriors-SMP/main/gi/Step%205-6%20for%208GB.jpg)|![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%205-6%20for%2016GB.jpg)|
 
 ## Installing The Modpack
 8. After that press the x button in the top mid-right portion of the screen, this will take you back to the my modpacks screen.
