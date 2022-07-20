@@ -1,0 +1,29 @@
+# Warriors SMP Install Guide
+
+## Installing Curseforge
+1. First you'll need to download the curseforge app, this is how you install the modpack! 
+2. Go to https://download.curseforge.com/ and download then install the app.
+
+![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%202.jpg)
+
+## Memory
+3. While that is installing, open your computer's settings, for windows click system at the top left, then scroll down till you see about and click it, you should see a line called Installed RAM, write down this number for later. For Mac users, press the apple icon in the top left, then press "About This Mac", Then look for the line that says Memory, write down this number (it should have a number followed by GB).
+
+|Windows|Mac|
+|--|--|
+|![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%203.jpg)|https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%203.png|  
+
+4. Once curseforge installs open it and press the settings (gear) icon in the bottom left corner.
+5. Select Minecraft under the Game Specific heading on the left.
+6. Scroll down til you see Java Settings and you should see a slider under Allocated Memory.
+7. Take that number you found in step 3, if that number says 8GB, then moved the slider to say 4096. If the number said 16GB or more, then you can move the slider anywhere from 4096 to 8192 (8192 is recommended if you have 16GB or more of ram).
+
+|8GB|16GB|
+|--|--|
+|https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%205-6%20for%208GB.jpg|![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%205-6%20for%2016GB.jpg)|
+
+## Installing The Modpack
+8. After that press the x button in the top mid-right portion of the screen, this will take you back to the my modpacks screen.
+9. Search for Warriors SMP in the search box at the top, you may have to scroll down to see it or you can select sort by latest update.
+10. Click the install button and then click the back button at the top left, you should now see the modpack being installed.
+11. Once it's installed you can press play!
