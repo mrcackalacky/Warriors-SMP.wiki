@@ -6,6 +6,8 @@
 
 ![Right click open in new tab](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%202.jpg)
 
+
+
 ## Memory
 3. While that is installing, open your computer's settings, for windows click system at the top left, then scroll down till you see about and click it, you should see a line called Installed RAM, write down this number for later. For Mac users, press the apple icon in the top left, then press "About This Mac", Then look for the line that says Memory, write down this number (it should have a number followed by GB).
 
@@ -22,8 +24,11 @@
 |--|--|
 |![](https://raw.githubusercontent.com/mrcackalacky/Warriors-SMP/main/gi/Step%205-6%20for%208GB.jpg)|![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%205-6%20for%2016GB.jpg)|
 
+
+
 ## Installing The Modpack
 8. After that press the x button in the top mid-right portion of the screen, this will take you back to the my modpacks screen.
+![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/step%207.jpg)
 9. Search for Warriors SMP in the search box at the top, you may have to scroll down to see it or you can select sort by latest update.
 ![Right click open in new tab](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%208.jpg)
 10. Click the install button and then click the back button at the top left, you should now see the modpack being installed.
