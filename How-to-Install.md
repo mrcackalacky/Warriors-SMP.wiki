@@ -11,7 +11,7 @@
 
 |Windows|Mac|
 |--|--|
-|![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%203.jpg)|https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%203.png|  
+|![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%203.jpg)|![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%203M.jpg)|  
 
 4. Once curseforge installs open it and press the settings (gear) icon in the bottom left corner.
 5. Select Minecraft under the Game Specific heading on the left.
@@ -25,5 +25,7 @@
 ## Installing The Modpack
 8. After that press the x button in the top mid-right portion of the screen, this will take you back to the my modpacks screen.
 9. Search for Warriors SMP in the search box at the top, you may have to scroll down to see it or you can select sort by latest update.
+![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%208.jpg)
 10. Click the install button and then click the back button at the top left, you should now see the modpack being installed.
+![](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%209.jpg)
 11. Once it's installed you can press play!
