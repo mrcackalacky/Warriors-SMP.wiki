@@ -18,7 +18,7 @@
 4. Once curseforge installs open it and press the settings (gear) icon in the bottom left corner.
 5. Select Minecraft under the Game Specific heading on the left.
 6. Scroll down til you see Java Settings and you should see a slider under Allocated Memory.
-7. Take that number you found in step 3, if that number says 8GB, then move the slider to say 4096MB. If the number in settings said 16GB [^1] or more, then you can move the slider anywhere from 4096MB to 8192MB (8192MB is recommended if you have 16GB or more of ram).
+7. Take that number you found in step 3, if that number says 8GB, then move the slider to say 4096MB. If the number in settings said 16GB or more, then you can move the slider anywhere from 4096MB to 8192MB (8192MB is recommended if you have 16GB or more of ram | If you plan to use shaders, you'll need to allocate at least 8GB (8192MB) of RAM).
 
 |8GB|16GB|
 |--|--|
@@ -34,6 +34,3 @@
 10. Click the install button and then click the back button at the top left, you should now see the modpack being installed.
 ![Right click open in new tab](https://github.com/mrcackalacky/Warriors-SMP/blob/main/gi/Step%209.jpg)
 11. Once it's installed you can press play!
-
-
-[^1]: If you plan to use shaders, its recommended that you allocate at least 8GB (8192MB).
